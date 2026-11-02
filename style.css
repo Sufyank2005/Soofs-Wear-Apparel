@@ -426,3 +426,83 @@ footer p {
         width: 75px;
     }
 }
+
+/* SHIPPING SELECTION PAGE */
+
+.shipping-page {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.shipping-page h2 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.shipping-page .form-label {
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.shipping-page .form-control,
+.shipping-page .form-select {
+    width: 100%;
+    padding: 12px;
+}
+
+.shipping-page .form-control:focus,
+.shipping-page .form-select:focus {
+    border-color: #555;
+    box-shadow: 0 0 0 0.2rem rgba(0, 0, 0, 0.1);
+}
+
+.shipping-page .btn-dark {
+    padding: 10px 25px;
+    background-color: #111;
+    border-color: #111;
+}
+
+.shipping-page .btn-dark:hover {
+    background-color: #444;
+    border-color: #444;
+}
+
+.shipping-error {
+    color: red;
+    font-size: 13px;
+    display: block;
+    margin-top: 5px;
+}
+
+.shipping-json-section {
+    padding: 20px;
+    background-color: #f4f1ed;
+    border-radius: 5px;
+}
+
+.shipping-json-section h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.shipping-json-section .json-output {
+    margin-bottom: 0;
+    overflow-x: auto;
+}
+
+/* SHIPPING PAGE RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+    .shipping-page {
+        margin: 15px;
+        padding: 15px;
+    }
+
+    .shipping-page h2 {
+        font-size: 26px;
+    }
+}
